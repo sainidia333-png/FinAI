@@ -1,0 +1,13 @@
+# Dependencies
+node_modules
+
+# Environment variables
+.env
+
+# Uploaded files (receipt images, etc.)
+uploads
+
+# Logs
+logs
+*.log
+npm-debug.log*
